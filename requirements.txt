@@ -1,0 +1,32 @@
+# ============================================================
+# LangGraph Multi-Agent Framework — requirements.txt
+# ============================================================
+
+# --- Core LangChain / LangGraph ---
+langchain>=1.1.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langgraph>=0.3.0
+langgraph-checkpoint-sqlite>=2.0.0
+
+# --- MCP Adapters ---
+langchain-mcp-adapters>=0.1.0
+mcp>=1.0.0
+fastmcp>=2.0.0
+
+# --- Embedding (BGE-M3) ---
+langchain-huggingface>=0.1.0
+sentence-transformers>=3.0.0
+
+# --- PostgreSQL / pgvector ---
+psycopg[binary]>=3.0.0
+pgvector>=0.3.0
+
+# --- HTTP & Async ---
+httpx>=0.27.0
+aiosqlite>=0.20.0
+
+# --- Config & Typing ---
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+typing-extensions>=4.12.0
