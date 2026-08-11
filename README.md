@@ -136,8 +136,9 @@ The agent can read, write, list, and manage files on disk via `FileManagementToo
 
 ## 📝 License
 
-MIT
+This project is licensed under the **GNU General Public License v3.0** — see the [LICENSE](LICENSE) file for details.
 
+> GPL v3 ensures that all derivative works remain free and open. If you modify and distribute this software, you must also make your source code available under the same license.
 ---
 
 <div align="center">
